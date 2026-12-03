@@ -3,3 +3,9 @@ name = "SigmaOS-r-lang"
 version = "0.1.0"
 category = "data-science"
 description = "R statistical computing environment for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-r"
+date = "2026-12-04"
+note = "Template scaffold merged into SigmaOS-r (sigma_hub family plan); repo archived (reversible via unarchive)."
