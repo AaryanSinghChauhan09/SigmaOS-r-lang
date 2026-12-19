@@ -1,6 +1,6 @@
 ---
 name: sigmaos-r-lang-maintenance
-description: Maintain SigmaOS-r-lang (system): R statistical computing environment for SigmaOS
+description: "Maintain SigmaOS-r-lang (system): R statistical computing environment for SigmaOS"
 ---
 
 # SigmaOS-r-lang Maintenance & Parity Skill
